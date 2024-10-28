@@ -21,6 +21,18 @@
  18. going deeper (More resources)
  ```
 
+In React Native  `flex`  does not work the same way that it does in CSS.  `flex`  is a number rather than a string, and it works according to the **Yoga** layout engine.
+
+When  `flex`  is a positive number, it makes the component flexible, and it will be sized proportional to its flex value. So a component with  `flex`  set to 2 will take twice the space as a component with  `flex`  set to 1.  
+
+`flex: <positive number>`  equates to  `flexGrow: <positive number>, flexShrink: 1, flexBasis: 0`.
+
+When  `flex`  is 0, the component is sized according to  `width`  and  `height`, and it is inflexible.
+
+When  `flex`  is -1, the component is normally sized according to  `width`  and  `height`. However, if there's not enough space, the component will shrink to its  `minWidth`  and  `minHeight`.
+
+`flexGrow`,  `flexShrink`, and  `flexBasis`  work the same as in CSS. 
+
 Flexbox is designed to provide a consistent layout on different screen sizes.
 
 > **caution**: Flexbox works the same way in React Native as it does in CSS on the web, with a few exceptions. The defaults are different, with `flexDirection` defaulting to `column` instead of `row`, `alignContent` defaulting to `flex-start` instead of `stretch`, `flexShrink` defaulting to `0` instead of `1`, the `flex` parameter only supporting a single number.

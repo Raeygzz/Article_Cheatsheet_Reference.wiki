@@ -1,4 +1,4 @@
-# Welcome to the Article_Cheatsheet_Reference wiki!
+# Welcome to the Article (Cheatsheet / Reference) wiki!
 
 This home page contains links, references, articles, resources, and cheat sheets. You can navigate to the respective topic to read or for revision purposes.
 

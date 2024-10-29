@@ -5,5 +5,5 @@ This home page contains links, references, articles, resources, and cheat sheets
 The topics are listed below:
 
 1. Flexbox revision and cheatsheet
-2. 
+2. Git Basic and Cheatsheet
 

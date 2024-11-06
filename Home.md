@@ -6,7 +6,7 @@ The topics are listed below:
 
 1. Flexbox revision and cheatsheet
 2. Git Basic and Cheatsheet
-3. Utility function
+3. Utility functions
 4. Interview - ReactJS / NextJS
 5. Interview - React Native / Expo / EAS
 

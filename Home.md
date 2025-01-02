@@ -13,4 +13,5 @@ The topics are listed below:
 - Interview Questions - ReactJS / NextJS
 - Interview Questions - React Native / Expo / EAS
 - Revision & Interview Question - Database (PostgreSQL, SQLite, MySQL)
+- AI & AI Agent && LLMs & Framework / Tools (Notes / Rules)
 - Utility functions

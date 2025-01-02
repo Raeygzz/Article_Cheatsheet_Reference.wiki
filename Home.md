@@ -4,10 +4,13 @@ This home page contains links, references, articles, resources, and cheat sheets
 
 The topics are listed below:
 
-1. Flexbox revision and cheatsheet
-2. Git Basic and Cheatsheet
-3. Utility functions
-4. Interview Questions - ReactJS / NextJS
-5. Interview Questions - React Native / Expo / EAS
-
-
+- HTML
+- CSS / Tailwind
+- Flexbox revision and cheatsheet
+- CSS Grid
+- Git Basic and Cheatsheet
+- Revision & Interview Questions - Javascript
+- Interview Questions - ReactJS / NextJS
+- Interview Questions - React Native / Expo / EAS
+- Revision & Interview Question - Database (PostgreSQL, SQLite, MySQL)
+- Utility functions
